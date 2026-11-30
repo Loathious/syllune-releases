@@ -1,7 +1,5 @@
-# Syllune
+# Syllune has moved
 
-Local dictation for Windows. Hold a key, speak, and your words are typed where your cursor is. Speech recognition runs on your own PC.
+Syllune now lives at **[github.com/Loathious/syllune](https://github.com/Loathious/syllune)**.
 
-**[Download the latest version](https://github.com/Loathious/syllune-releases/releases/latest)**
-
-This repository only holds Syllune's installers and release notes.
+Download the newest version from its [Releases](https://github.com/Loathious/syllune/releases). This repository is archived and no longer updated.
